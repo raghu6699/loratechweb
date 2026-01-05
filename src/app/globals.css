@@ -1,0 +1,67 @@
+:root {
+  /* LoraTech Brand Colors */
+  --brand-primary: #2563eb; /* Professional blue */
+  --brand-secondary: #1e40af;
+  --brand-accent: #60a5fa;
+  --brand-success: #10b981;
+  
+  /* Light mode */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9fafb;
+  --bg-tertiary: #f3f4f6;
+  --bg-card: #ffffff;
+  
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-tertiary: #9ca3af;
+  
+  --border-default: #e5e7eb;
+  --border-hover: #d1d5db;
+  
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-card: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+[data-theme="dark"] {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-tertiary: #334155;
+  --bg-card: #1e293b;
+  
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-tertiary: #64748b;
+  
+  --border-default: #334155;
+  --border-hover: #475569;
+  
+  --shadow-card: 0 4px 6px -1px rgb(0 0 0 / 0.3);
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[var(--bg-primary)] text-[var(--text-primary)] antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply rounded-lg bg-brand-primary px-6 py-3 font-semibold text-white transition-all hover:bg-brand-secondary focus:outline-none focus:ring-2 focus:ring-brand-primary focus:ring-offset-2;
+  }
+  
+  .btn-secondary {
+    @apply rounded-lg border-2 border-brand-primary px-6 py-3 font-semibold text-brand-primary transition-all hover:bg-brand-primary hover:text-white focus:outline-none focus:ring-2 focus:ring-brand-primary focus:ring-offset-2;
+  }
+  
+  .card {
+    @apply rounded-xl border border-[var(--border-default)] bg-[var(--bg-card)] p-6 shadow-[var(--shadow-card)] transition-all;
+  }
+  
+  .card-hover {
+    @apply card hover:border-brand-primary hover:shadow-lg;
+  }
+}
