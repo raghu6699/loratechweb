@@ -187,7 +187,7 @@ Update metadata in `src/app/layout.tsx` for global SEO settings.
 
 ## 📧 Contact Information
 
-- **Email**: loratechsolutions@gmail.com
+- **Email**: hi@loratechsolutions.com
 - **Phone**: +91 (861) 853-2085
 - **Website**: https://loratechsolutions.com
 

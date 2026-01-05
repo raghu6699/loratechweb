@@ -43,13 +43,13 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  return ( antialiased">
+  return (
+    <html lang="en" className={`${inter.variable} ${crimson.variable}`}>
+      <body className="font-sans antialiased">
         <Header />
         {children}
         <Footer />
-      
-    <html lang="en" className={`${inter.variable} ${crimson.variable}`}>
-      <body className="font-sans">{children}</body>
+      </body>
     </html>
   );
 }

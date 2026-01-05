@@ -40,10 +40,10 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-semibold text-[var(--text-primary)]">Email</h3>
                     <a
-                      href="mailto:loratechsolutions@gmail.com"
+                      href="mailto:hi@loratechsolutions.com"
                       className="mt-1 text-[var(--text-secondary)] hover:text-brand-primary"
                     >
-                      loratechsolutions@gmail.com
+                      hi@loratechsolutions.com
                     </a>
                   </div>
                 </div>

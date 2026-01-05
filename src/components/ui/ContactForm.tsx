@@ -125,7 +125,7 @@ export default function ContactForm() {
 
       {status === "error" && (
         <div className="rounded-md bg-red-50 p-4 text-sm text-red-800 dark:bg-red-900/20 dark:text-red-400">
-          Something went wrong. Please try again or email us directly at loratechsolutions@gmail.com
+          Something went wrong. Please try again or email us directly at hi@loratechsolutions.com
         </div>
       )}
 

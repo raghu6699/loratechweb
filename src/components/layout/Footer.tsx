@@ -33,7 +33,7 @@ export default function Footer() {
               Empowering academics and businesses with research mentorship, career development, and cutting-edge tech solutions.
             </p>
             <div className="mt-4 space-y-2 text-sm text-[var(--text-secondary)]">
-              <p>📧 loratechsolutions@gmail.com</p>
+              <p>📧 hi@loratechsolutions.com</p>
               <p>📞 +91 (861) 853-2085</p>
             </div>
           </div>
